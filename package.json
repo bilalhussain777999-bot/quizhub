@@ -1,0 +1,12 @@
+{
+  "name": "quizhub",
+  "version": "1.0.0",
+  "description": "QuizHub - Online Quiz System (Teacher, Student and Admin)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
